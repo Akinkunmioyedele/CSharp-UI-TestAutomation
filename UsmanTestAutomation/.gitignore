@@ -1,1 +1,7 @@
 .VS
+# Ignore bin and obj folders
+bin/
+obj/
+.vs/
+# Ignore screenshots
+Screenshots/
