@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\pages\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\model\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\model\\cartmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\features\\cart.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\features\\cart.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\features\\login.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\features\\login.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\setup\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\setup\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\pages\\cartpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\setup\\webdriverextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\setup\\webdriverextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\browserfactories\\chromebrowserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\browserfactories\\chromebrowserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\stepdefinitions\\commonstep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\stepdefinitions\\commonstep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\stepdefinitions\\cartsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\stepdefinitions\\cartsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\stepdefinitions\\loginsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\stepdefinitions\\loginsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\features\\categories.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\features\\categories.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\stepdefinitions\\categorysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\stepdefinitions\\categorysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\pages\\categorypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\pages\\categorypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\contants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\contants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|c:\\users\\anuni\\source\\repos\\usmantestautomation\\usmantestautomation\\features\\signup.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EFDF8CD1-355C-4E82-A64D-3AE90DDD9627}|UsmanTestAutomation\\DemoBlazeUIAutomation.csproj|solutionrelative:usmantestautomation\\features\\signup.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\LoginPage.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Pages\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\LoginPage.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Pages\\LoginPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T15:42:57.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\SetUp\\Context.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\SetUp\\Context.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\SetUp\\Context.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\SetUp\\Context.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:30:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CommonStep.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CommonStep.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\StepDefinitions\\CommonStep.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CommonStep.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\StepDefinitions\\CommonStep.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAADwvxYBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T20:38:25.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChromeBrowserFactory.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\BrowserFactories\\ChromeBrowserFactory.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\BrowserFactories\\ChromeBrowserFactory.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\BrowserFactories\\ChromeBrowserFactory.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\BrowserFactories\\ChromeBrowserFactory.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA0wBMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T18:55:50.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartPage.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\CartPage.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Pages\\CartPage.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\CartPage.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Pages\\CartPage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T18:22:13.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebDriverExtension.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\SetUp\\WebDriverExtension.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\SetUp\\WebDriverExtension.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\SetUp\\WebDriverExtension.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\SetUp\\WebDriverExtension.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAADgv1oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T19:09:24.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartModel.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Model\\CartModel.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Model\\CartModel.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Model\\CartModel.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Model\\CartModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:20:45.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginSteps.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\LoginSteps.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\StepDefinitions\\LoginSteps.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\LoginSteps.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\StepDefinitions\\LoginSteps.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAEwF0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T17:20:19.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.feature",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Login.feature",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Features\\Login.feature",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Login.feature",
+              "RelativeToolTip": "UsmanTestAutomation\\Features\\Login.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABPAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-08-30T15:08:50.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartSteps.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CartSteps.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\StepDefinitions\\CartSteps.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CartSteps.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\StepDefinitions\\CartSteps.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAlwHsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:38:41.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cart.feature",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Cart.feature",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Features\\Cart.feature",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Cart.feature",
+              "RelativeToolTip": "UsmanTestAutomation\\Features\\Cart.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAABtAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-14T20:59:53.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Categories.feature",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Categories.feature",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Features\\Categories.feature",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\Categories.feature",
+              "RelativeToolTip": "UsmanTestAutomation\\Features\\Categories.feature",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-14T18:00:31.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategorySteps.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CategorySteps.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\StepDefinitions\\CategorySteps.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\StepDefinitions\\CategorySteps.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\StepDefinitions\\CategorySteps.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADgvxkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:53:16.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryPage.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\CategoryPage.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Pages\\CategoryPage.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Pages\\CategoryPage.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Pages\\CategoryPage.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T20:53:36.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Model\\LoginModel.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Model\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Model\\LoginModel.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Model\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T21:20:49.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Contants.cs",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Contants.cs",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Contants.cs",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Contants.cs",
+              "RelativeToolTip": "UsmanTestAutomation\\Contants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T18:58:49.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SignUp.feature",
+              "DocumentMoniker": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\SignUp.feature",
+              "RelativeDocumentMoniker": "UsmanTestAutomation\\Features\\SignUp.feature",
+              "ToolTip": "C:\\Users\\anuni\\source\\repos\\UsmanTestAutomation\\UsmanTestAutomation\\Features\\SignUp.feature",
+              "RelativeToolTip": "UsmanTestAutomation\\Features\\SignUp.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-08T20:12:07.644Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

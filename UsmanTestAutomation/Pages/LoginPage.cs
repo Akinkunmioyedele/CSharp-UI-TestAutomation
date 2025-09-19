@@ -65,8 +65,7 @@ namespace DemoBlazeTestFramework.Pages
         public bool VerifyWelcomeMessage(String welcomeUsermessage)
         {
             //  return _driver.GetUrl();
-            var message = _driver.FindElement(welcjh
-                omeMessage);
+            var message = _driver.FindElement(welcomeMessage);
             var messageExist = message.Text.Contains(welcomeUsermessage);
 
             return (messageExist);
